@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<!--====== Head ======-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#121212" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <title>Italy Barbershop</title>
+    <link rel="stylesheet" href="css/main.css">
+    <script src="https://kit.fontawesome.com/4850cd74ae.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="assets/italyBarbershop.png">
+    <meta name="description" content="Italy Barbershop es una barbería de alta calidad que ofrece servicios de corte de cabello, afeitado y cuidado personal. Nuestro equipo de barberos profesionales se dedica a brindar una experiencia única y personalizada a cada cliente. Con un ambiente acogedor y moderno, Italy Barbershop es el lugar perfecto para relajarse y disfrutar">
+    <meta name="keywords" content="barbería, corte de cabello, afeitado, cuidado personal, barberos profesionales, experiencia personalizada, ambiente acogedor, moderno">  
+    <meta name="author" content="Web Forge Company">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://italybarbershop.com">
+    <meta property="og:title" content="Italy Barbershop - Estilo y Tradición en Buenos Aires">
+    <meta property="og:description" content="Barbería premium con servicios de corte de cabello, afeitado clásico y cuidado personal. Ambiente moderno y acogedor. Reserva tu turno online.">
+    <meta property="og:image" content="https://italybarbershop.com/assets/italyBarbershop.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://italybarbershop.com">
+    <meta property="twitter:title" content="Italy Barbershop - Estilo y Tradición en Buenos Aires">
+    <meta property="twitter:description" content="Barbería premium con servicios de corte de cabello, afeitado clásico y cuidado personal. Ambiente moderno y acogedor. Reserva tu turno online.">
+    <meta property="twitter:image" content="https://italybarbershop.com/assets/italyBarbershop.png">
+
+    <!-- Schema.org LocalBusiness -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Italy Barbershop",
+      "description": "Barbería boutique con experiencia premium. Estilo, tradición y tecnología para que salgas renovado siempre.",
+      "url": "https://italybarbershop.com",
+      "telephone": "+541112345678",
+      "email": "info@italybarbershop.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Italia 123",
+        "addressLocality": "Ciudad",
+        "addressCountry": "AR"
+      },
+      "openingHours": [
+        "Mo-Fr 09:00-21:00",
+        "Sa 09:00-18:00"
+      ],
+      "priceRange": "$$",
+      "image": "https://italybarbershop.com/assets/italyBarbershop.png",
+      "sameAs": [
+        "https://www.facebook.com/italybarbershop",
+        "https://www.instagram.com/italybarbershop",
+        "https://www.twitter.com/italybarbershop"
+      ]
+    }
+    </script>
+</head>
+
+<!--====== Body ======-->
+
+<body>
+    <a class="skip-link" href="#inicio">Ir al contenido principal</a>
+
+    <!--====== Header ======-->
+
+    <header>
+        <div class="logo"></div>
+        <h2 class="logo-title">Italy Barbershop</h2>
+        <nav class="header__nav">
+            <ul>
+                <li class="navigation__item menu-active"><a href="#inicio" aria-label="Ir a inicio">Inicio</a></li>
+                <li class="navigation__item"><a href="#servicios" aria-label="Ir a servicios">Servicios</a></li>
+                <li class="navigation__item"><a href="#galeria" aria-label="Ir a galería">Galería</a></li>
+                <li class="navigation__item"><a href="#mapa" aria-label="Ir a mapa">Mapa</a></li>
+                <li class="navigation__item booking-button"><a href="#reservas" aria-label="Reservar turno">Reservar Turno</a></li>
+            </ul>
+        </nav>
+        <button class="hamburger-menu" id="hamburgerBtn" aria-label="Abrir menú de navegación">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <!--====== Mobile Menu ======-->
+    <nav class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-menu__list">
+            <li class="mobile-menu__item"><a href="#inicio" aria-label="Ir a inicio">Inicio</a></li>
+            <li class="mobile-menu__item"><a href="#servicios" aria-label="Ir a servicios">Servicios</a></li>
+            <li class="mobile-menu__item"><a href="#galeria" aria-label="Ir a galería">Galería</a></li>
+            <li class="mobile-menu__item"><a href="#mapa" aria-label="Ir a mapa">Mapa</a></li>
+            <li class="mobile-menu__item"><a href="#reservas" aria-label="Reservar turno">Reservar Turno</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        
+        <!--====== Hero ======-->
+
+        <section class="hero" id="inicio">
+            <video class="hero__background" autoplay muted loop playsinline preload="metadata" poster="assets/hero-background-poster.jpg">
+                <source src="assets/hero-background.mp4" type="video/mp4">
+                Tu navegador no soporta video de fondo.
+            </video>
+            <div class="hero__content animate-on-scroll animate-hidden" style="--delay:0.0s">
+                <h1 class="hero__title">Bienvenido a Italy Barbershop</h1>
+                <p class="hero__subtitle">Donde el estilo y la tradición se encuentran</p>
+                <div class="booking-button2">
+                    <a href="#reservas">Reservar Turno</a>
+                </div>
+            </div>
+        </section>
+
+        <!--====== Services ======-->
+
+            <section id="servicios" class="services">
+                <h2 class="section-title">Nuestros Servicios</h2>
+                <div class="services__list">
+                    <div class="service-item animate-on-scroll animate-hidden" style="--delay:0.1s">
+                        <h3>Corte de Cabello</h3>
+                        <p>Ofrecemos cortes de cabello modernos y clásicos para hombres, adaptados a tu estilo y preferencias.</p>
+                    </div>
+                    <div class="service-item animate-on-scroll animate-hidden" style="--delay:0.2s">
+                        <h3>Afeitado Clásico</h3>
+                        <p>Disfruta de un afeitado tradicional con navaja, utilizando productos de alta calidad para cuidar tu piel.</p>
+                    </div>
+                    <div class="service-item animate-on-scroll animate-hidden" style="--delay:0.3s">
+                        <h3>Cuidado Personal</h3>
+                        <p>Además de cortes y afeitados, ofrecemos servicios de cuidado personal como tratamientos capilares y arreglo de barba.</p>
+                    </div>
+                </div>
+        </section>
+
+        <!--====== Gallery ======-->
+
+        <section id="galeria" class="gallery">
+            <div class="gallery__header">
+                <h2 class="section-title">Galería de Estilo</h2>
+                <p class="gallery__subtitle">Inspírate con nuestros mejores cortes y afeitados; calidad de barbería de primer nivel.</p>
+            </div>
+            <div class="gallery__grid">
+                <figure class="gallery__item animate-on-scroll animate-hidden" tabindex="0" style="--delay:0.1s">
+                    <img src="assets/cortemoderno.png" alt="Corte degradado con efecto fade" loading="lazy" decoding="async">
+                    <figcaption>Corte Degradado Clásico</figcaption>
+                </figure>
+                <figure class="gallery__item animate-on-scroll animate-hidden" tabindex="0" style="--delay:0.2s">
+                    <img src="assets/cortebarba.png" alt="Afeitado con navaja y toalla caliente" loading="lazy" decoding="async">
+                    <figcaption>Afeitado Tradicional</figcaption>
+                </figure>
+                <figure class="gallery__item animate-on-scroll animate-hidden" tabindex="0" style="--delay:0.3s">
+                    <img src="assets/cortemoderno.png" alt="Perfilado de barba con diseño moderno" loading="lazy" decoding="async">
+                    <figcaption>Barba Perfilada</figcaption>
+                </figure>
+                <figure class="gallery__item animate-on-scroll animate-hidden" tabindex="0" style="--delay:0.4s">
+                    <img src="assets/cortebarba.png" alt="Interior elegante y cómodo de barbería" loading="lazy" decoding="async">
+                    <figcaption>Ambiente Moderno</figcaption>
+                </figure>
+                <figure class="gallery__item animate-on-scroll animate-hidden" tabindex="0" style="--delay:0.5s">
+                    <img src="assets/cortemoderno.png" alt="Tratamiento de cuidado capilar premium" loading="lazy" decoding="async">
+                    <figcaption>Cuidado Premium</figcaption>
+                </figure>
+                <figure class="gallery__item animate-on-scroll animate-hidden" tabindex="0" style="--delay:0.6s">
+                    <img src="assets/cortemoderno.png" alt="Equipo de barberos certificadas atendiendo clientes" loading="lazy" decoding="async">
+                    <figcaption>Barberos Expertos</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!--====== Map ======-->
+
+        <section id="mapa" class="map">
+            <div class="map__header">
+                <h2 class="section-title">Encuéntranos</h2>
+                <p class="map__subtitle">Estamos en el centro de la ciudad para que llegues fácil y rápido. Ven en transporte público o auto, en un ambiente profesional y seguro.</p>
+            </div>
+            <div class="map__block animate-on-scroll animate-hidden" style="--delay:0.2s">
+                <div class="map__container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3282.1234567890123!2d-58.1234567890123!3d-34.1234567890123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a123456789012%3A0x1234567890123456!2sItaly%20Barbershop!5e0!3m2!1ses-419!2sar!4v1234567890123" frameborder="0" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <aside class="map__info animate-on-scroll animate-hidden" style="--delay:0.3s">
+                    <h3>Dirección</h3>
+                    <p>Av. Italia 123, Ciudad</p>
+                    <h3>Horario</h3>
+                    <p>Lun - Vie: 09:00 - 21:00</p>
+                    <p>Sáb: 09:00 - 18:00</p>
+                    <h3>Contacto</h3>
+                    <p>Teléfono: <a href="tel:+541112345678" class="link">+54 11 1234 5678</a></p>
+                    <p>Email: <a href="mailto:info@italybarbershop.com" class="link">info@italybarbershop.com</a></p>
+                    <h3>Accesos rápidos</h3>
+                    <ul class="map__details">
+                        <li>Estacionamiento en frente</li>
+                        <li>Parada de metro a 200m</li>
+                        <li>Acceso para sillas de ruedas</li>
+                        <li>Reservas online disponibles</li>
+                    </ul>
+                    <a href="#reservas" class="btn btn--primary">Reservar turno</a>
+                </aside>
+            </div>
+        </section>
+
+        <!--====== Booking ======-->
+        <section id="reservas" class="booking">
+            <div class="booking__header">
+                <h2 class="section-title">Reserva tu turno</h2>
+                <p class="booking__subtitle">Selecciona el servicio, el día y la hora que prefieras. Nuestro sistema de reservas es fácil de usar y te garantiza tu lugar en nuestra barbería.</p>
+            </div>
+            <form class="booking__form" action="#" method="POST" id="bookingForm">
+                <div class="booking__grid">
+                    <div class="form-group">
+                        <label for="name">Nombre completo</label>
+                        <input type="text" id="name" name="name" required placeholder="Ingresa tu nombre">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" required placeholder="nombre@dominio.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Teléfono</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="+54 11 1234 5678">
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Servicio</label>
+                        <select id="service" name="service" required>
+                            <option value="">Selecciona uno</option>
+                            <option value="corte">Corte de Cabello</option>
+                            <option value="afeitado">Afeitado Clásico</option>
+                            <option value="barba">Cuidado de Barba</option>
+                            <option value="personal">Cuidado Personal</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Fecha</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Hora</label>
+                        <input type="time" id="time" name="time" required>
+                    </div>
+                </div>
+                <div class="form-group textarea-group">
+                    <label for="notes">Notas / Comentarios</label>
+                    <textarea id="notes" name="notes" rows="4" placeholder="Cuéntanos lo que necesitas"></textarea>
+                </div>
+                <button type="submit" class="btn btn--primary">Enviar reserva</button>
+                <p class="booking__status" id="bookingStatus" aria-live="polite"></p>
+            </form>
+        </section>
+
+    </main>
+
+
+    <!--====== Footer ======-->
+    <footer class="footer animate-on-scroll animate-hidden" style="--delay:0.1s">
+        <div class="footer__grid">
+            <div class="footer__about animate-on-scroll animate-hidden" style="--delay:0.2s">
+                <h3>Italy Barbershop</h3>
+                <p>Barbería boutique con experiencia premium. Estilo, tradición y tecnología para que salgas renovado siempre.</p>
+            </div>
+            <div class="footer__links animate-on-scroll animate-hidden" style="--delay:0.3s">
+                <h4>Enlaces rápidos</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#mapa">Mapa</a></li>
+                    <li><a href="#reservas">Reservas</a></li>
+                </ul>
+            </div>
+            <div class="footer__contact">
+                <h4>Contacto</h4>
+                <p>Av. Italia 123, Ciudad</p>
+                <p>+54 11 1234 5678</p>
+                <p><a href="mailto:info@italybarbershop.com">info@italybarbershop.com</a></p>
+                <div class="social-media">
+                    <a href="https://www.facebook.com/italybarbershop" target="_blank" rel="noopener noreferrer">Facebook</a>
+                    <a href="https://www.instagram.com/italybarbershop" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://www.twitter.com/italybarbershop" target="_blank" rel="noopener noreferrer">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer__copyright">&copy; 2024 Italy Barbershop. Todos los derechos reservados.</div>
+    </footer>
+    <button id="backToTop" class="back-to-top" aria-label="Volver arriba"><i class="fa fa-angle-up" aria-hidden="true"></i></button>
+
+  <!--====== Scripts ======-->
+    <script src="js/main.js"></script>
+</body>
+</html>
